@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Jobs - Listings</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="jobs">
+  <header class="header">
+    <div class="container"></div>
+  </header>
+  <main class="container">
+    <div class="card">
+      <h2>Job Listings</h2>
+      <div style="display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;">
+        <input id="searchInput" placeholder="Search by title, company, location..." style="flex:1;padding:8px;border-radius:8px;border:1px solid #ddd" />
+        <select id="typeFilter" style="width:160px;padding:8px;border-radius:8px;border:1px solid #ddd">
+          <option value="all">All Types</option>
+          <option>Full-time</option>
+          <option>Part-time</option>
+          <option>Internship</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid" style="margin-top:12px">
+      <div>
+        <div id="jobsList"></div>
+      </div>
+      <aside>
+        <div class="card"><h4>Tips</h4><div class="small">Use the search & filter to find jobs faster. Login as candidate to apply.</div></div>
+      </aside>
+    </div>
+
+    <div class="footer">Job board demo</div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

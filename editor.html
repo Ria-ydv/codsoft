@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Blog Editor — Create or Edit</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row">
+      <h1 class="brand">Post Editor</h1>
+      <nav>
+        <a href="admin.html">Back to Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="postForm" class="card">
+      <input type="hidden" id="postId" />
+      <label>Title</label>
+      <input id="title" required placeholder="Post title" />
+
+      <div class="row">
+        <div class="col">
+          <label>Author</label>
+          <input id="author" placeholder="Your name" />
+        </div>
+        <div class="col">
+          <label>Cover Image URL (optional)</label>
+          <input id="cover" placeholder="https://example.com/image.jpg" />
+        </div>
+      </div>
+
+      <label>Content</label>
+      <textarea id="content" rows="10" required placeholder="Write your blog content here..."></textarea>
+
+      <div class="row" style="justify-content:flex-end;gap:8px;margin-top:10px">
+        <button type="button" class="btn outline" onclick="window.location='admin.html'">Cancel</button>
+        <button class="btn">Save Post</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">Level 2 Task 3 — Blog App</footer>
+
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", handleEditor);
+  </script>
+</body>
+</html>

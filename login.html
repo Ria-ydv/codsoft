@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Login / Signup</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="auth">
+  <header class="header">
+    <div class="container"></div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <div class="card">
+        <h3>Login</h3>
+        <form id="loginForm">
+          <div><label>Email</label><input id="liEmail" type="email" required /></div>
+          <div><label>Password</label><input id="liPass" type="password" required /></div>
+          <div style="margin-top:8px;"><button class="cta">Login</button></div>
+        </form>
+        <div style="margin-top:12px;" class="small">Demo accounts: <strong>employer@demo.com / demo123</strong> (employer) and <strong>candidate@demo.com / demo123</strong> (candidate)</div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>Sign Up</h3>
+          <form id="signupForm">
+            <div><label>Name</label><input id="suName" required /></div>
+            <div><label>Email</label><input id="suEmail" type="email" required /></div>
+            <div><label>Password</label><input id="suPass" type="password" required /></div>
+            <div><label>Role</label>
+              <select id="suRole"><option value="candidate">Candidate</option><option value="employer">Employer</option></select>
+            </div>
+            <div style="margin-top:8px;"><button class="cta">Sign Up</button></div>
+          </form>
+        </div>
+      </aside>
+    </div>
+
+    <div class="footer">Create an account to post or apply.</div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>My Blog — Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row">
+      <h1 class="brand">My Blog</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Latest Posts</h2>
+      <div id="postsGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">Level 2 Task 3 — Blog App (HTML/CSS/JS)</footer>
+
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", renderHome);
+  </script>
+</body>
+</html>
